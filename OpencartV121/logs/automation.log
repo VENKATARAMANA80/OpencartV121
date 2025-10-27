@@ -1,0 +1,33 @@
+2025-10-27 11:10:56 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\91798\Downloads\OpencartV121\OpencartV121\Master.xml
+
+2025-10-27 11:11:14 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-10-27 11:11:15 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-10-27 11:11:17 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-10-27 11:11:17 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-10-27 11:11:20 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-10-27 11:11:21 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-10-27 11:11:21 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-10-27 11:11:32 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-10-27 11:17:36 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\91798\Downloads\OpencartV121\OpencartV121\Master.xml
+
+2025-10-27 11:17:47 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-10-27 11:17:48 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-10-27 11:17:49 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-10-27 11:17:49 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-10-27 11:17:53 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-10-27 11:17:53 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-10-27 11:17:53 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-10-27 11:18:04 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-10-27 11:19:47 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\91798\Downloads\OpencartV121\OpencartV121\Master.xml
+
+2025-10-27 11:19:57 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-10-27 11:19:59 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-10-27 11:20:00 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-10-27 11:20:00 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-10-27 11:20:08 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-10-27 11:20:08 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-10-27 11:20:08 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-10-27 11:20:21 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
